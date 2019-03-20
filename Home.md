@@ -1,6 +1,6 @@
 # ReactOS on Xbox notes
 
-These are my quick notes from memory and what I had laying around on my machine when I was working on this last. There will be issues along the way :).
+These are my quick notes from memory and what I had laying around on my machine when I was working on this last. There will be issues along the way :). The last time I was working on this it managed to get to the end of freeldr (graphical loading screen loader etc).
 
 My goal is not so much to run ReactOS on Xbox, but rather to leverage the ReactOS kernel to replace the original MS kernel for use specifically with XQEMU (and strip everything else away). There is a lot of work to do here in (a) getting ReactOS working again on Xbox and (b) making it so ReactOS's kernel can replace the original MS kernel.
 
