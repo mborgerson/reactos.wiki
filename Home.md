@@ -2,7 +2,7 @@
 
 These are my quick notes from memory and what I had laying around on my machine when I was working on this last. There will be issues along the way :). The last time I was working on this it managed to get to the end of freeldr (graphical loading screen loader etc) in XQEMU.
 
-My goal is not so much to run a complete ReactOS on Xbox (though it is possible!), but rather to leverage the ReactOS kernel to replace the original MS kernel for use specifically with XQEMU (and strip everything else away). There is a lot of work to do here in (a) getting ReactOS working again on Xbox and (b) making it so ReactOS's kernel can replace the original MS kernel.
+My goal is not so much to run a complete ReactOS desktop on Xbox (though it is possible!), but rather to leverage the ReactOS kernel to replace the original MS kernel for use specifically with XQEMU (and strip everything else away). There is a lot of work to do here in (a) getting ReactOS working again on Xbox and (b) making it so ReactOS's kernel can replace the original MS kernel.
 
 This work requires a motivated individual who wants to dig into the architecture of things at the lowest levels. Fortunately ReactOS is participating in the 2019 Google Summer of Code, and both (a) and (b) are project goals! Learn more [here](https://reactos.org/wiki/Google_Summer_of_Code_2019) and get involved!
 
