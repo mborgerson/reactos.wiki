@@ -23,7 +23,7 @@ Create a simple build script:
 	-DOPTIMIZE=0 -DGDB=TRUE -DCMAKE_BUILD_TYPE=Debug -DSEPARATE_DBG=TRUE && \
 	cd reactos && ninja -k 0 && ninja livecd' > tmp_file
 
-Notice that I've enabled GDB here. You can debug ReactOS via GDB inside XQEMU ;).
+Notice that I've enabled debug here. You can debug ReactOS via GDB inside XQEMU ;).
 
 Finally, build using RosBE:
 
